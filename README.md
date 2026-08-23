@@ -1,7 +1,7 @@
 # Keeta UX Redesign
 
 <p align="center">
-  <img src="keeta-cover.png" width="800">
+  <img src="keeta-cover.png.jpg" width="800">
 </p>
 
 ## About the Project
